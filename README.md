@@ -6,6 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Production+AI+%2F+ML+Systems;Computer+Vision+%7C+NLP+%7C+Generative+AI;Turning+Research+into+Scalable+Products;Engineering+Intelligence+at+Enterprise+Scale" alt="Typing SVG" />
 </a>
 
+
 <br/>
 
 ![Presidential Gold Medalist](https://img.shields.io/badge/Presidential%20Gold%20Medalist-CGPA%203.77%2F4.0-6D28D9?style=for-the-badge&labelColor=1a1a2e)
